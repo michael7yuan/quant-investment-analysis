@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+output/
+Data/raw/
+
+# Data that must not be shared publicly
+sp500_stocks*.csv
+market_returns*.csv
+teranet_hpi_monthly.csv
