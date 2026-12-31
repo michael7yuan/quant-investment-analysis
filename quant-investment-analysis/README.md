@@ -10,15 +10,8 @@ Three team studies on stock factors, mutual fund fees and real estate, written i
 
 ## Credits
 
-This is team work, and the notebooks were written by the whole team. The full commit history is in the [original team repository](https://github.com/Chara1236/CFM301).
-
-My coding work in the commit history includes the volatility factor model and the winsorization (limiting extreme returns) in the Volatility Factor study.
+This is team work, and the notebooks were written by the whole team. [original team repository](https://github.com/Chara1236/CFM301).
 
 ## Data
 
-Some data is not included because it can't be shared publicly:
-
-- **Volatility Factor:** the stock data comes from CRSP, which needs a licence.
-- **Real Estate:** the Teranet house price index has to be downloaded from housepriceindex.ca under its terms of use.
-
-Those two notebooks need the missing files to run again, but their saved results can be read here. The Mutual Funds notebook runs with the files in this repository.
+Some data (mainly from CRSP) is not included because it can't be shared publicly. The notebooks need the missing files to run again, but their saved results can be read here.
